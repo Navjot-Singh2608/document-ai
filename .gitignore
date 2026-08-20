@@ -1,0 +1,70 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDEs
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local databases / vector stores
+chroma/
+chroma_db/
+chroma_data/
+faiss_index/
+vector_store/
+
+# SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.tmp
+*.temp
+
+# Uploaded/local documents
+uploads/
+documents/
+data/
+
+# Secrets / keys
+*.pem
+*.key
+credentials.json
+
+# LangChain / app cache
+.cache/
+
+# UV
+.uv/
