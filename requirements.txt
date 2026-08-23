@@ -1,3 +1,7 @@
+# Core
+fastapi
+
+#Langchain
 langchain
 langchain-openai
 langchain-community
@@ -7,6 +11,7 @@ pypdf
 python-docx
 docx2txt
 langchain-text-splitters
+langchain-postgres
 faiss-cpu
 
 

@@ -1,6 +1,8 @@
 # Virtual environments
 venv/
 .venv/
+.rag-env313/
+rag-env313/
 env/
 
 # Python cache
